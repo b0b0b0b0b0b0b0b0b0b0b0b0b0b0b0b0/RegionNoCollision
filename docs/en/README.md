@@ -18,14 +18,19 @@ Return to vanilla behavior:
 /rg flag spawn player-collision
 ```
 
-Use the `__global__` region for a whole world. WorldGuard itself controls who may change flags.
+| Value | Result |
+|---|---|
+| `deny` | players do not push each other |
+| `allow` or flag not set | vanilla pushing |
+
+The flag applies in about a second, no relog needed. Use the `__global__` region for a whole world. WorldGuard itself controls who may change flags.
 
 ## Requirements
 
 - Paper **1.18.2** or newer (Spigot and Folia are not supported)
 - WorldGuard **7.0.7** or newer, and WorldEdit
 
-Tested on Paper 1.18.2, including with TAB 6.2.1. On Paper 26.3, startup was tested.
+Tested on Paper 1.21.10 with real players and on Paper 1.18.2 with bots, including with TAB 6.2.1. On Paper 26.3, only startup was tested.
 
 ## How it works
 
