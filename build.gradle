@@ -29,7 +29,6 @@ dependencies {
     compileOnly("io.papermc.paper:paper-api:1.18.2-R0.1-SNAPSHOT")
     compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.7")
     compileOnly("com.github.NEZNAMY:TAB-API:5.2.5")
-    compileOnly("net.elytrium:serializer:1.1.1")
 }
 
 tasks {

@@ -2,30 +2,7 @@ name: RegionNoCollision
 version: '${version}'
 main: bm.b0b0b0.SoulRNC.regionNoCollision.RegionNoCollision
 api-version: '1.18'
-description: Disables player pushing inside WorldGuard regions
+description: WorldGuard flag that disables player pushing in regions
 authors: [ b0b0b0 ]
 depend: [ WorldGuard ]
 softdepend: [ TAB ]
-libraries:
-  - net.elytrium:serializer:1.1.1
-commands:
-  regionnocollision:
-    description: RegionNoCollision management
-    usage: /<command> help
-    aliases: [ rnc ]
-permissions:
-  regionnocollision.admin:
-    description: Full access to plugin commands
-    default: op
-    children:
-      regionnocollision.command.reload: true
-      regionnocollision.command.status: true
-  regionnocollision.command.reload:
-    description: Reload config and language files
-    default: op
-  regionnocollision.command.status:
-    description: Check collision state of a player
-    default: op
-  regionnocollision.bypass:
-    description: Keep pushing in protected regions, works only with bypass-enabled in config.yml
-    default: false
